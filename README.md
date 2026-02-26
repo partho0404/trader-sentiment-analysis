@@ -16,11 +16,12 @@ pip install pandas numpy matplotlib seaborn
    - `sentiment.csv` — Bitcoin Fear/Greed sentiment dataset
    - `trader.csv` — Hyperliquid historical trades dataset
 3. Open `Partho_Trader_Sentiment_Analysis.ipynb` in Jupyter:
+   
    ```bash
    Partho_Trader_Sentiment_Analysis.ipynb
    ```
-4. Run all cells top-to-bottom (`Kernel → Restart & Run All`).
-5. Five charts will be saved to the working directory automatically.
+5. Run all cells top-to-bottom (`Kernel → Restart & Run All`).
+6. Five charts will be saved to the working directory automatically.
 
 ---
 
